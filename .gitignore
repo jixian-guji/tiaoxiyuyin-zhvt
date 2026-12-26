@@ -1,0 +1,19 @@
+# 编译中间产物
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+
+!源码/mulu.toc
+
+# 编译生成的重复 PDF 与临时图（成品/ 与 模板/ 为权威）
+源码/*.pdf
+源码/yshs.png
+源码/preview_*.png
